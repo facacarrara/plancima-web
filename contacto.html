@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacto — Plan Cima</title>
+<meta name="description" content="Contactate con Plan Cima. Contanos cómo podemos ayudarte con tu negocio digital.">
+<meta property="og:title" content="Contacto — Plan Cima">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-logo">Plan<span>Cima</span></a>
+    <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav>
+      <ul class="nav-menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="consultorias.html">Consultorías</a></li>
+        <li><a href="contacto.html" class="active">Contacto</a></li>
+        <li><a href="contacto.html" class="btn btn-primary nav-cta">Contactanos</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h1>Cuéntanos: ¿Cómo podemos ayudarte?</h1>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="contact-layout">
+      <!--
+        Formulario de contacto — placeholder de Formspree.
+        Pasos para activarlo:
+        1. Crear cuenta gratis en https://formspree.io
+        2. Crear un formulario nuevo y copiar su endpoint (https://formspree.io/f/XXXXXXX)
+        3. Reemplazar TU_ID_AQUI en el atributo "action" de abajo por ese endpoint.
+      -->
+      <form class="contact-form" action="https://formspree.io/f/TU_ID_AQUI" method="POST">
+        <div>
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" required>
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div>
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Enviar</button>
+      </form>
+
+      <div class="contact-info">
+        <h3>Datos de contacto</h3>
+        <div class="item">✉️ <a href="mailto:info@plancima.com"><strong>info@plancima.com</strong></a></div>
+        <div class="item">💬 <a href="https://wa.me/5491126687027" target="_blank" rel="noopener"><strong>+54 9 11 2668-7027</strong></a></div>
+        <div class="item">📷 <a href="https://instagram.com/plan.cima" target="_blank" rel="noopener"><strong>@plan.cima</strong></a></div>
+        <div class="item">💼 <a href="https://linkedin.com/in/plancima11/" target="_blank" rel="noopener"><strong>linkedin.com/in/plancima11</strong></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">Plan<span>Cima</span></div>
+        <p style="color:rgba(255,255,255,0.7);max-width:280px;">No Improvises. Avanza con un plan sólido.</p>
+      </div>
+      <div>
+        <h4>Navegación</h4>
+        <a href="index.html">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="consultorias.html">Consultorías</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <a href="mailto:info@plancima.com">info@plancima.com</a>
+        <a href="https://wa.me/5491126687027" target="_blank" rel="noopener">+54 9 11 2668-7027</a>
+      </div>
+      <div>
+        <h4>Redes</h4>
+        <a href="https://instagram.com/plan.cima" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://linkedin.com/in/plancima11/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 Plan Cima. Todos los derechos reservados.</div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

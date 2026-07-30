@@ -1,0 +1,9 @@
+# Archivos de referencia internos, no forman parte del sitio publicado
+CLAUDE.md.md
+plancima_copywriting.docx
+~$*.docx
+TEORIA/
+
+# Sistema
+.DS_Store
+Thumbs.db
