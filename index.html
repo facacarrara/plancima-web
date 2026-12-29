@@ -3,154 +3,279 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Plan Cima — Agencia de Marketing y Negocios Online</title>
-<meta name="description" content="Plan Cima es una agencia de marketing y negocios digitales. Servicios y consultorías para profesionales, emprendedores y empresas. No improvises, avanzá con un plan sólido.">
-<meta property="og:title" content="Plan Cima — Agencia de Marketing y Negocios Online">
-<meta property="og:description" content="No improvises. Avanzá con un plan sólido. Servicios y consultorías para tu negocio digital.">
+<title>Plan Cima — Consultoría estratégica y de datos para empresas</title>
+<meta name="description" content="Convertimos los datos de tu empresa en decisiones rentables. Diagnóstico, plan de acción a 90 días y tablero de métricas para ordenar tu crecimiento.">
+<meta name="theme-color" content="#1A2335">
+<meta property="og:title" content="Plan Cima — Consultoría estratégica y de datos">
+<meta property="og:description" content="Convertimos los datos de tu empresa en decisiones rentables.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://plancima.com.ar/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231A2335'/%3E%3Cg fill='none' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath stroke='%23F1EDE6' d='M52 17 36 38c-3 3-6 3-9 0l-9-9'/%3E%3Cpath stroke='%23D2BB97' d='M14 49l8-11c6-8 8-9 14-24l8 12M38 33l8 13'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/home.css">
+<script>document.documentElement.classList.add('js');</script>
 </head>
-<body>
+<body id="top">
+<a class="skip" href="#contenido">Saltar al contenido</a>
 
-<header class="navbar">
-  <div class="container">
-    <a href="index.html" class="nav-logo">Plan<span>Cima</span></a>
-    <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-    <nav>
-      <ul class="nav-menu">
-        <li><a href="index.html" class="active">Inicio</a></li>
+<!-- Isologo reutilizable -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="isologo" viewBox="30 74 168 102">
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="6">
+      <path stroke="#F1EDE6" d="M191.75,78.29l-56.17,72.75-.16.14c-2.49,2.12-5.33,3.42-8.59,3.23l-2.89-.67-.57-.16c-2.8-1.48-5.33-3.4-7.52-5.69l-.82-.86c-1.63-1.71-3.31-3.36-5.05-4.96l-4.63-4.24"/>
+      <path stroke="#D2BB97" d="M92.19,125.08l-7.11-6.19-2.09-1.34c-1.47-1.34-5.8-1.12-7.39.12-.34.26-1.69.9-2.59,1.59-.39.3-1.66,1.4-2.79,2.69l-25.21,35.31c-5.15,6.82-17.43,15.78-9.07,13.61l15.43-2.67c.73-.08,10.48-3.33,16.15-6.36l5.77-3.51c.61-.28,7.12-5.06,7.62-5.5,3.75-3.26,13.54-11.85,53.31-73.97l20.14,32.14"/>
+      <path stroke="#D2BB97" d="M165.22,127.98l29.06,44.22"/>
+    </g>
+  </symbol>
+</svg>
+
+<!-- NAVBAR -->
+<header class="nav">
+  <div class="nav-pill">
+    <a class="logo" href="#top" aria-label="Plan Cima — inicio">
+      <svg class="logo-mark" viewBox="0 0 168 102" aria-hidden="true"><use href="#isologo"/></svg>
+      <span class="logo-word">Plan<em>Cima</em></span>
+    </a>
+    <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <nav aria-label="Principal">
+      <ul class="nav-menu" id="menu">
+        <li><a href="#metodologia">Metodología</a></li>
         <li><a href="servicios.html">Servicios</a></li>
-        <li><a href="consultorias.html">Consultorías</a></li>
-        <li><a href="contacto.html">Contacto</a></li>
-        <li><a href="contacto.html" class="btn btn-primary nav-cta">Contactanos</a></li>
+        <li><a href="#resultados">Casos / Enfoque</a></li>
+        <li><a href="#equipo">Nosotros</a></li>
+        <li><a class="btn btn-primary btn-sm" href="contacto.html">Agendar diagnóstico <span aria-hidden="true">↗</span></a></li>
       </ul>
     </nav>
   </div>
 </header>
 
+<main id="contenido">
+
+<!-- HERO -->
 <section class="hero">
-  <div class="container">
-    <span class="tagline">No Improvises. Avanza con un plan sólido.</span>
-    <h1>Agencia de Marketing y Negocios Online</h1>
-    <p class="subtitle" style="margin-left:auto;margin-right:auto;">Ayudamos a profesionales, emprendedores y empresas a sacar el máximo provecho de su negocio digital.</p>
-    <div class="hero-ctas">
-      <a href="servicios.html" class="btn btn-primary">Ver Servicios</a>
-      <a href="consultorias.html" class="btn btn-secondary">Consultorías</a>
+  <div class="grid-bg" aria-hidden="true"></div>
+  <span class="ring" style="width:760px;height:760px;right:-120px;top:-260px" aria-hidden="true"></span>
+  <span class="ring" style="width:420px;height:420px;right:60px;top:-90px" aria-hidden="true"></span>
+  <span class="cross" style="left:calc(50% - 576px);top:54px" aria-hidden="true"></span>
+  <span class="cross" style="left:calc(50% + 564px);top:54px" aria-hidden="true"></span>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="pill-tag reveal">Consultoría estratégica y de datos</span>
+      <h1 class="reveal">Convertimos los<br class="br-d"> datos de tu<br class="br-d"> empresa en<br class="br-d"> <em>decisiones rentables</em></h1>
+      <p class="lead reveal">Auditamos tu operación comercial, ordenamos tus métricas y diseñamos un plan de ejecución a medida.</p>
+      <div class="hero-ctas reveal">
+        <a class="btn btn-primary" href="contacto.html">Agendar diagnóstico <span aria-hidden="true">↗</span></a>
+        <a class="btn btn-ghost" href="#metodologia">Ver metodología</a>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <svg class="watermark" viewBox="30 74 168 102"><g stroke="#D9C7A5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M191.75,78.29l-56.17,72.75-.16.14c-2.49,2.12-5.33,3.42-8.59,3.23l-2.89-.67-.57-.16c-2.8-1.48-5.33-3.4-7.52-5.69l-.82-.86c-1.63-1.71-3.31-3.36-5.05-4.96l-4.63-4.24"/>
+        <path d="M92.19,125.08l-7.11-6.19-2.09-1.34c-1.47-1.34-5.8-1.12-7.39.12-.34.26-1.69.9-2.59,1.59-.39.3-1.66,1.4-2.79,2.69l-25.21,35.31c-5.15,6.82-17.43,15.78-9.07,13.61l15.43-2.67c.73-.08,10.48-3.33,16.15-6.36l5.77-3.51c.61-.28,7.12-5.06,7.62-5.5,3.75-3.26,13.54-11.85,53.31-73.97l20.14,32.14"/>
+        <path d="M165.22,127.98l29.06,44.22"/>
+      </g></svg>
+      <div class="report">
+        <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+        <div class="report-head"><span>Informe ejecutivo</span><small>Q4</small></div>
+        <p class="label">Crecimiento de facturación</p>
+        <div class="big"><strong>+12%</strong><span>vs. trimestre anterior</span></div>
+        <div class="bars"><i style="height:30%"></i><i style="height:42%"></i><i style="height:38%"></i><i style="height:53%"></i><i style="height:61%"></i><i style="height:70%"></i><i style="height:82%"></i><i style="height:100%"></i></div>
+        <p class="note">Datos ilustrativos</p>
+      </div>
+      <div class="mini-card"><small>Conversión</small><strong>3,8%</strong><span>▲ +0,6 pp</span></div>
+      <div class="plan-chip"><span>✓</span> Plan de acción a 90 días</div>
     </div>
   </div>
 </section>
 
-<section class="problems">
-  <div class="container">
-    <div class="section-header">
-      <h2>Te podemos ayudar si tenés los siguientes problemas</h2>
+<!-- RESULTADOS -->
+<section class="block" id="resultados">
+  <div class="grid-bg" aria-hidden="true"></div>
+  <span class="ring" style="width:760px;height:760px;right:-200px;top:-300px" aria-hidden="true"></span>
+  <div class="wrap">
+    <div class="block-head">
+      <div class="reveal"><span class="eyebrow">(01) Resultados</span><h2>Lo que se mide, se mejora</h2></div>
+      <p class="lead reveal">Cada proyecto arranca con una línea base y termina con indicadores claros para saber si el plan está funcionando.</p>
     </div>
-    <div class="problems-grid">
-      <div class="problem-card">
-        <div class="icon">👥</div>
-        <h3>Base de Datos</h3>
-        <ul>
-          <li>Necesito aumentar mi lista de clientes.</li>
-          <li>Quiero recopilar información de mis contactos.</li>
-        </ul>
-      </div>
-      <div class="problem-card">
-        <div class="icon">📊</div>
-        <h3>Inteligencia de Mercado</h3>
-        <ul>
-          <li>Tengo pocos datos de mi mercado.</li>
-          <li>¿Es necesario reinventar mi producto o servicio?</li>
-        </ul>
-      </div>
-      <div class="problem-card">
-        <div class="icon">💰</div>
-        <h3>Rentabilidad</h3>
-        <ul>
-          <li>Me cuesta ponerle precio a mis servicios / productos.</li>
-          <li>Mi negocio no es tan rentable como debería.</li>
-        </ul>
-      </div>
-      <div class="problem-card">
-        <div class="icon">🔄</div>
-        <h3>Proceso de Ventas</h3>
-        <ul>
-          <li>No tengo un proceso de venta bien definido.</li>
-          <li>Quiero venderle a más personas.</li>
-        </ul>
-      </div>
-      <div class="problem-card">
-        <div class="icon">📣</div>
-        <h3>Publicidad Online</h3>
-        <ul>
-          <li>Quiero atraer más público, pero no sé hacer publicidad.</li>
-          <li>Quiero desarrollar campañas de email marketing.</li>
-        </ul>
-      </div>
+    <div class="stats">
+      <div class="stat reveal"><strong><sup>+</sup>120%</strong><p>Crecimiento promedio en facturación</p></div>
+      <div class="stat reveal"><strong>220%</strong><p>Retorno sobre inversión en las acciones que ejecutamos</p></div>
+      <div class="stat reveal"><strong><sup>+</sup>15</strong><p>Empresas y equipos acompañados</p></div>
     </div>
   </div>
 </section>
 
-<section class="bg-primary team-section text-center">
-  <div class="container">
-    <h2>Nuestro equipo</h2>
-    <p>Hola, somos Fede y Fabri, creadores de Plan Cima. Creamos esta consultora con el fin de entregar valor y soluciones a tu negocio. Sabemos lo que significa enfrentar los retos de cada etapa del negocio y queremos ayudarte a superarlos.</p>
-    <p><strong>Nos encantaría acompañarte en ese proceso.</strong></p>
+<!-- METODOLOGÍA -->
+<section class="block alt" id="metodologia">
+  <div class="grid-bg" aria-hidden="true"></div>
+  <span class="ring" style="width:600px;height:600px;left:-300px;bottom:-200px" aria-hidden="true"></span>
+  <div class="wrap">
+    <div class="block-head">
+      <div class="reveal"><span class="eyebrow">(02) Metodología</span><h2>Diseñamos un plan que se puede medir</h2></div>
+    </div>
+    <div class="steps">
+      <article class="step reveal">
+        <span class="num" aria-hidden="true">01</span>
+        <h3>Diagnóstico</h3>
+        <p>Reunión de inicio y análisis de tu mercado, tu cliente y tu proceso de venta actual.</p>
+        <div class="deliverable"><small>ENTREGABLE</small><span>Mapa de fugas comerciales y auditoría de datos</span></div>
+      </article>
+      <article class="step reveal">
+        <span class="num" aria-hidden="true">02</span>
+        <h3>Plan de acción</h3>
+        <p>Conectamos los hallazgos y definimos estrategias de comercialización priorizadas.</p>
+        <div class="deliverable"><small>ENTREGABLE</small><span>Hoja de ruta priorizada a 90 días</span></div>
+      </article>
+      <article class="step reveal">
+        <span class="num" aria-hidden="true">03</span>
+        <h3>Métricas y seguimiento</h3>
+        <p>Dejamos indicadores claros para ejecutar el plan y saber si está funcionando.</p>
+        <div class="deliverable"><small>ENTREGABLE</small><span>Tablero de control ejecutivo</span></div>
+      </article>
+    </div>
   </div>
 </section>
 
-<section class="newsletter text-center">
-  <div class="container">
-    <h2>Sumate a nuestros suscriptores</h2>
-    <p class="subtitle" style="margin-left:auto;margin-right:auto;">Recibí cada mes las últimas tendencias, ideas de negocio y herramientas útiles para tu emprendimiento o empresa.</p>
-    <!-- Placeholder: reemplazar action por el endpoint de Formspree cuando esté creado -->
-    <form class="newsletter-form" action="https://formspree.io/f/TU_ID_AQUI" method="POST">
-      <input type="email" name="email" placeholder="Tu email" required>
-      <button type="submit" class="btn btn-primary">Suscribirme</button>
-    </form>
+<!-- CÓMO EMPEZAR -->
+<section class="block" id="empezar">
+  <div class="grid-bg" aria-hidden="true"></div>
+  <span class="ring" style="width:620px;height:620px;right:-160px;top:-260px" aria-hidden="true"></span>
+  <div class="wrap">
+    <div class="block-head">
+      <div class="reveal"><span class="eyebrow">(03) Cómo empezar</span><h2>Dos formas de trabajar con nosotros</h2></div>
+    </div>
+    <div class="offers">
+      <article class="offer featured reveal">
+        <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+        <span class="badge">★ Servicio estrella</span>
+        <h3>Estudio Integral</h3>
+        <p>Acompañamiento profundo para empresas que quieren ordenar su crecimiento de punta a punta.</p>
+        <ul class="checks">
+          <li>Investigación de mercado y Buyer Persona</li>
+          <li>Diseño de métricas y tablero de seguimiento</li>
+          <li>Reestructuración del proceso de ventas</li>
+          <li>Plan de acción priorizado para ejecutar</li>
+        </ul>
+        <a class="btn btn-primary" href="servicios.html">Ver el Estudio Integral <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="offer reveal">
+        <span class="badge">Consultoría 1:1</span>
+        <h3>Sesión de Diagnóstico</h3>
+        <p>Ideal para destrabar un problema puntual, auditar tu embudo actual y validar el rumbo en 90 minutos.</p>
+        <ul class="checks">
+          <li>Sesión online de 90 minutos</li>
+          <li>Revisión de tu propuesta de valor</li>
+          <li>Auditoría de tu embudo actual</li>
+        </ul>
+        <a class="btn btn-ghost" href="contacto.html">Agendar diagnóstico <span aria-hidden="true">↗</span></a>
+      </article>
+    </div>
   </div>
 </section>
 
-<section class="text-center">
-  <div class="container">
-    <h2>Cuéntanos: ¿Cómo podemos ayudarte?</h2>
-    <a href="contacto.html" class="btn btn-primary">Contactanos</a>
+<!-- TESTIMONIO + CLIENTES -->
+<section class="block alt" id="clientes">
+  <div class="grid-bg" aria-hidden="true"></div>
+  <span class="ring" style="width:900px;height:900px;left:calc(50% - 450px);top:-380px" aria-hidden="true"></span>
+  <div class="wrap">
+    <div class="quote reveal">
+      <div class="mark" aria-hidden="true">“</div>
+      <blockquote>En tres meses pasamos de 30 % a 85 % de ocupación de los módulos y bajamos a la mitad el tiempo de respuesta a profesionales interesados.</blockquote>
+      <div class="author">
+        <span class="avatar" aria-hidden="true">BT</span>
+        <div><strong>Dra. Belén Tolosa</strong><span>Manager — Consultorios 1° de Mayo</span></div>
+      </div>
+    </div>
+    <div class="clients reveal">
+      <h3>Empresas con las que trabajamos</h3>
+      <div class="logos">
+        <figure><div class="tile"><img src="assets/images/clientes/american-fit.png" alt="Logo de American Fit" loading="lazy"></div><figcaption>American Fit</figcaption></figure>
+        <figure><div class="tile"><img src="assets/images/clientes/natalia-pessana.png" alt="Logo de la Dra. Natalia Pessana, cirugía plástica y reconstructiva" loading="lazy"></div><figcaption>Natalia Pessana</figcaption></figure>
+        <figure><div class="tile"><img src="assets/images/clientes/mazzei.png" alt="Logo de Mazzei Inversiones Inmobiliarias" loading="lazy"></div><figcaption>Mazzei Inversiones</figcaption></figure>
+        <figure><div class="tile"><img src="assets/images/clientes/consultorios-1-de-mayo.jpg" alt="Logo de Consultorios 1° de Mayo" loading="lazy"></div><figcaption>Consultorios 1° de Mayo</figcaption></figure>
+        <figure><div class="tile"><img src="assets/images/clientes/grito-criollo.jpg" alt="Logo de Grito Criollo" loading="lazy"></div><figcaption>Grito Criollo</figcaption></figure>
+      </div>
+    </div>
   </div>
 </section>
 
+<!-- EQUIPO -->
+<section class="block" id="equipo">
+  <div class="grid-bg" aria-hidden="true"></div>
+  <span class="ring" style="width:560px;height:560px;right:-100px;top:60px" aria-hidden="true"></span>
+  <div class="wrap team">
+    <div class="copy reveal">
+      <span class="eyebrow">(04) Nuestro equipo</span>
+      <h2>Un equipo detrás de cada plan</h2>
+      <p>En <strong>Plan Cima</strong> entregamos valor y soluciones concretas a empresas. Trabajamos junto a tu equipo para superar los retos de cada etapa del negocio.</p>
+    </div>
+    <div class="people reveal">
+      <figure class="person" style="margin:0">
+        <img src="assets/images/equipo/federico.jpg" alt="Ing. Federico Carrara" width="720" height="1079" loading="lazy">
+        <h3>Ing. Federico Carrara</h3><span>Strategy Partner</span>
+      </figure>
+      <figure class="person" style="margin:56px 0 0">
+        <img src="assets/images/equipo/fabrizio.jpg" alt="Ing. Fabrizio Carrara" width="720" height="1079" loading="lazy">
+        <h3>Ing. Fabrizio Carrara</h3><span>Customer Success Manager</span>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta">
+  <div class="grid-bg" aria-hidden="true"></div>
+  <span class="ring" style="width:520px;height:520px;left:-200px;bottom:-260px" aria-hidden="true"></span>
+  <span class="ring" style="width:560px;height:560px;right:-180px;bottom:-200px" aria-hidden="true"></span>
+  <span class="cross" style="left:calc(50% - 576px);top:44px" aria-hidden="true"></span>
+  <span class="cross" style="left:calc(50% + 564px);top:44px" aria-hidden="true"></span>
+  <div class="wrap">
+    <h2 class="reveal">¿Hablamos de <em>lo que necesita tu empresa</em>?</h2>
+    <p class="reveal">Agendá una reunión de 30 minutos para evaluar la viabilidad de tu proyecto.</p>
+    <a class="btn btn-dark reveal" href="contacto.html">Agendar diagnóstico <span aria-hidden="true">↗</span></a>
+    <small>Respondemos a la brevedad</small>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
 <footer class="footer">
-  <div class="container">
+  <div class="wrap">
     <div class="footer-grid">
       <div>
-        <div class="footer-logo">Plan<span>Cima</span></div>
-        <p style="color:rgba(255,255,255,0.7);max-width:280px;">No Improvises. Avanza con un plan sólido.</p>
+        <a class="logo" href="#top" aria-label="Plan Cima — inicio">
+          <svg class="logo-mark" viewBox="0 0 168 102" aria-hidden="true"><use href="#isologo"/></svg>
+          <span class="logo-word">Plan<em>Cima</em></span>
+        </a>
+        <span class="tagline-logo">ESTRATEGIA &amp; DATOS</span>
+        <p>Consultoría estratégica y de datos para empresas.</p>
       </div>
       <div>
         <h4>Navegación</h4>
-        <a href="index.html">Inicio</a>
+        <a href="#metodologia">Metodología</a>
         <a href="servicios.html">Servicios</a>
-        <a href="consultorias.html">Consultorías</a>
-        <a href="contacto.html">Contacto</a>
+        <a href="#resultados">Casos / Enfoque</a>
+        <a href="#equipo">Nosotros</a>
       </div>
       <div>
         <h4>Contacto</h4>
         <a href="mailto:info@plancima.com">info@plancima.com</a>
         <a href="https://wa.me/5491126687027" target="_blank" rel="noopener">+54 9 11 2668-7027</a>
-      </div>
-      <div>
-        <h4>Redes</h4>
-        <a href="https://instagram.com/plan.cima" target="_blank" rel="noopener">Instagram</a>
-        <a href="https://linkedin.com/in/plancima11/" target="_blank" rel="noopener">LinkedIn</a>
+        <ul><li>CABA - Santa Fe - Argentina</li></ul>
       </div>
     </div>
-    <div class="footer-bottom">© 2026 Plan Cima. Todos los derechos reservados.</div>
+    <div class="footer-bottom">
+      <span>© 2026 Plan Cima. Todos los derechos reservados.</span>
+      <span><a href="#">Aviso legal</a> &nbsp;·&nbsp; <a href="#">Política de privacidad</a></span>
+    </div>
   </div>
+  <div class="wrap wordmark" aria-hidden="true"><span>PlanCima</span></div>
 </footer>
 
-<script src="js/main.js"></script>
+<script src="js/home.js"></script>
 </body>
 </html>
