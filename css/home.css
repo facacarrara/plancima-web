@@ -5,6 +5,7 @@
   --bg: #1A2335;
   --surface: #222C41;
   --surface-2: #2A3550;
+  --deep: #10172A;
   --border: #38445F;
   --champagne: #D9C7A5;
   --ivory: #F4F0E8;
@@ -156,6 +157,9 @@ h1 { font-family: var(--serif); font-weight: 500; font-size: clamp(42px, 5.6vw, 
 .block-head h2 { margin-top: 18px; max-width: 560px; }
 .block-head .lead { max-width: 440px; justify-self: end; }
 .alt { background: var(--surface); }
+/* Un tono distinto por sección */
+#resultados, #equipo { background: var(--deep); }
+#clientes { background: var(--surface-2); }
 
 /* Resultados */
 .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
